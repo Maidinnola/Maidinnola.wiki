@@ -11,8 +11,11 @@ Holiday house cleaning tips
 Before you open the doors to welcome your loved ones for holiday season celebrations, go through our quick holiday house cleaning tips to help you get your home ready.
 
 •  Prepare a list – making a to-do list helps you remember all the essential tasks so you don’t miss out any important task.
+
 •  Set your priorities – if you are running out of time, set your priorities and start with that area. For example, cleaning the living room, kitchen and bathroom is more important than the bedroom.
+
 •  Get in touch with professional cleaners – connect with professional house cleaners and share your expectations with them. If you have a special request regarding cleaning supplies, such as using environmentally-friendly products only, make sure you inform them before they arrive. 
+
 • Don’t get stressed – the last and most important cleaning tip is try not to get stressed – easier said than done, we know! Relax and start with one cleaning task, complete that one before moving onto the next one. Get help from family members and you’ll have it sorted in no time.
 
 
